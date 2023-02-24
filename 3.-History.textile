@@ -5,3 +5,12 @@ At first, I was just a simple mod user, one of first mods I used on my device wa
 After some time I felt my device got slowed by that launcher mod and thought it happened bcz of adding extra options and blurs to launcher. 
 I was Right. After uninstalling launcher I felt my Redmi 9 running smoother, but I had nothing to do. I just have to use that launcher mode to have animations. (Guess how much Redmi 9's CPU and GPU is weak in UI lol)
 
+After some time, I saw xiaomi launched new widgets on MIUI 12.5 China for high end devices. I was really interested to use that widgets, but it was only possible by having CN Rom and a launcher mod "if that launcher was able to load" !
+So I started asking about porting this widgets to Global ROM. An old method was available on XiaomiuiMod but it wasn't complete.
+I started learning and porting widgets. It was impossible without helps of kakashi1v1, MMETMA, selfmuser, and other pro people in miuimod telegram community. 
+First release of MIUIwidgets module came without launcher and had non-touched China ROM required apps inside. So for example you had to have China ROM for that to work or you had very low chance to get widgets work in global ROM and you had to lose your online themes 🤣 
+After Release 1.1, I included Sipollo's launcher inside my mod but I didn't asked him for permission 🤯 
+It continued untill v4.xx, after that sipollo understood that and asked to remove my mod from channel and he was right. Read below link on telegram 
+https://t.me/xiaomiuimods/907
+
+After that, V5 series born. Series without launcher. See this post on telegram channel
