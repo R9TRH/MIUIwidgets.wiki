@@ -9,7 +9,10 @@ After some time, I saw xiaomi launched new widgets on MIUI 12.5 China for high e
 So I started asking about porting this widgets to Global ROM. An old method was available on XiaomiuiMod but it wasn't complete.
 I started learning and porting widgets. It was impossible without helps of kakashi1v1, MMETMA, selfmuser, and other pro people in miuimod telegram community. 
 First release of MIUIwidgets module came without launcher and had non-touched China ROM required apps inside on Feb. 5, 2022. So for example you had to have China ROM for that to work or you had very low chance to get widgets work in global ROM and you had to lose your online themes 🤣 
-After Release 1.1, I included Sipollo's launcher inside my mod but I didn't asked him for permission 🤯 
+After Release 1.1, I included Sipollo's launcher inside my mod but I didn't asked him for permission 🤯
+On 15 feb, Dear AadilGillani published my module in biggest miui mod community for first time, see this post on telegram:
+ "Xiaomiui Post 853":https://t.me/xiaomiuimods/853
+
 It continued untill v4.xx, after that sipollo understood that and asked to remove my mod from channel and he was right. Read below link on telegram 
 "Xiaomiui Post 907":https://t.me/xiaomiuimods/907
 "MIUIwidgets Post 191":https://t.me/MiuiWidgets/191
@@ -21,3 +24,9 @@ After some time and some basic learnings on telegram groups, I released my first
 
 On May 22, I created this GitHub Repo
 
+First stable build of V7 Series with EU launcher released 20 June. See this post on telegram:
+"MIUIwidgets Post 356":https://t.me/MiuiWidgets/356
+V7.0 build's post deleted bcz of bootloop
+
+After that, I continued the project untill now, currently we have V8 for pads too :) 
+This days, I don't have my epic Redmi 9, where this project born, the phone is stolen. But still I'm developing it. I hope see better days on this mod and having more fun together, with all you MIUI mod community ❤️ 
