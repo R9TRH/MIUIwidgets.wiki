@@ -1,0 +1,7 @@
+V5.x : Series without launcher. Can be used with other launcher mods.
+
+V6.x : Series with official RELEASE launcher from Xiaomi (previously ALPHA Launchers). Launcher inside is modded to unlock high end features on all devices. Features like widgets and animations.
+
+V7.x : Exaxtly same as V6.x but with xiaomi.eu launchers. This versions has more options like app hide and changing search bar to Google.
+
+V8.x : Same as V6.x but only for Xiaomi Pads. Launcher for pads are different.
